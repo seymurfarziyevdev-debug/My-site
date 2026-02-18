@@ -1,0 +1,295 @@
+/*
+|----------------------------------------------------------------------------
+	AboutMe - Personal Portfolio Resume HTML Template Responsive CSS
+	Author: MGScoder
+	Author URL: https://themeforest.net/user/mgscoder
+	primary color: #ffd200	rgba(255, 210, 0, 0.99)
+	secondary color: #023276 rgba(2, 50, 118, 0.99)
+|----------------------------------------------------------------------------
+*/
+@media screen and (min-width: 1400px) {
+	.container {
+		max-width: 1340px;
+	}
+	.service-single-content .service-content, .service-single-content .service-content .share-icon {
+		margin: 0;
+	}
+	.pfolio-single-content aside .title-box, .widget-area .recent-posts .title-box {
+		margin-top: 0;
+	}
+}
+
+@media screen and (max-width: 1199px) {
+	#about .about-text-block {
+		margin-left: 0;
+		padding: 30px;
+	}
+	#singlesectionbanner .banner-content h1, #singlesectionbanner .banner-content h2 {
+		font-size: 40px;
+	}
+	
+	nav.navbar.mgsbsnavbar .navbar-nav a.nav-link i {
+		display: none;
+	}
+	
+	/*************************** Timeline ***************************/
+	.about-timeline-style .nav.nav-tabs {
+		max-width: 100%;
+	}
+	.about-timeline-style .icon-holder i {
+		left: 0;
+		margin: 0 0 0 7.5px;
+	}
+	.about-timeline-style .icon-holder .tab-content-title {
+		left: 0%;
+		margin-left: 85px;
+	}
+	.about-timeline-style ul.timeline:before {
+		left: 40px;
+	}
+	.about-timeline-style ul.timeline > li > .timeline-panel, .about-timeline-style ul.timeline > li.timeline-right > .timeline-panel {
+		float: left;
+		max-width: 550px;
+		margin-left: 85px;
+	}
+	.about-timeline-style ul.timeline > li > .timeline-panel {
+		width: -webkit-calc(100% - 85px);
+		width: calc(100% - 85px);
+	}
+	.about-timeline-style ul.timeline > li > .timeline-badge {
+		left: 15px;
+		margin-left: 0;
+	}
+	.about-timeline-style ul.timeline > li > .timeline-panel:before {
+		border-left-width: 0;
+		border-right-width: 15px;
+		left: -15px;
+		right: auto;
+	}
+	.about-timeline-style ul.timeline > li > .timeline-panel:after {
+		border-left-width: 0;
+		border-right-width: 14px;
+		left: -14px;
+		right: auto;
+	}
+	.about-timeline-style .timeline li p.date, .about-timeline-style .timeline li p.date-inverted {
+		left: 20px;
+		font-weight: 400;
+		margin: 10px 0 20px 80px;
+		font-size: 14px;
+		text-align: center;
+		top: 0;
+		top: -35px;
+	}
+	.about-timeline-style .timeline .experience-content {
+		text-align: left;
+	}
+	
+}
+
+@media screen and (max-width: 991px) {
+	#header nav.navbar.mgsbsnavbar .navbar-collapse {
+		margin-top: 14px;
+	}
+	#header nav.navbar.mgsbsnavbar .navbar-collapse ul.navbar-nav {
+		width: 240px;
+		max-width: 100%;
+		padding: 5px;
+		background-color: #fff;
+		border: 1px solid var(--mgs-secondary-color);
+		border-radius: 0 0 5px 5px;
+	}
+	#header.mgsfixed-nav nav.navbar.mgsbsnavbar .navbar-nav a.nav-link {
+		border: 1px solid #fff;
+		background-color: #fff;;
+	}
+	#header nav.navbar.mgsbsnavbar .navbar-nav a.nav-link {
+		border-radius: 0;
+	}
+	nav.navbar.mgsbsnavbar .navbar-nav a.nav-link i {
+		display: inline-block;
+	}
+	nav.navbar.mgsbsnavbar .navbar-brand {
+		padding: 0;
+	}
+	nav.navbar.mgsbsnavbar .navbar-nav a.nav-link, .mgsfixed-nav nav.navbar.mgsbsnavbar .navbar-nav a.nav-link {
+		padding: .5rem 1rem;
+		text-align: center;
+	}
+	nav.navbar.mgsbsnavbar .navbar-brand {
+		padding: 0;
+	}
+	.mgsfixed-nav nav.navbar.mgsbsnavbar .navbar-brand > img.logo, .mgsfixed-nav .navbar-brand .logo {
+		height: 56px;
+	}	
+	.navbar-collapse ul li {	
+		border-bottom: 1px solid rgba(255, 210, 0, 0.5);
+	}
+	
+	#profile-summery .profile-info-wrap {
+		margin-bottom: 60px;
+	}	
+	.intro-text {
+		margin: 0 0 60px 0;
+	}
+	.about-box.intro-me-text h1.header-title-text {
+		font-size: 56px;
+	}	
+	#singlesectionbanner .button-holder {
+		margin-top: 30px;
+	}
+	.banner-content h4 {
+		font-size: 20px;
+	}	
+	#singlesectionbanner, #single-page-banner.single-page-banner, .parallax  {
+		background-attachment: scroll;
+	}	
+}
+
+@media screen and (max-width: 767px) {
+	.section-title-block .section-title {
+		padding: 10px;
+	}
+	#about .about-text-block {
+		padding: 30px;
+		margin: 50px 0 0;
+	}
+	.about-box.intro-me-text h1.header-title-text {
+		font-size: 42px;
+	}
+	.pfolio-single-content aside#sidebar .title-box:first-child {
+		margin-top: 100px;
+	}
+	
+	.service-single-content aside {
+		margin-top: 0;
+	}
+	.pfolio-single-content aside.sidebar {
+		margin-top: 60px;
+	}
+}
+@media screen and (max-width: 575px) {	
+	.section-title-block .section-title {
+		padding: 10px 15px;
+	}
+	.about-text-block {
+		margin: 30px 0 0;
+	}
+	#about .progressbar-wrap .col-sm-6 {
+		-ms-flex: 0 0 50%;
+		flex: 0 0 50%;
+		max-width: 50%;
+	}
+	.about-box.intro-me-text h1.header-title-text {
+		font-size: 38px;
+	}
+	#about .about-timeline-style .nav.nav-tabs > li {
+		width: 49%;
+		margin: 0 auto;
+	}
+	#about .about-text-block .button-holder {
+		text-align: center;
+	}
+	
+	#footer .latest-pfolio .col-sm-6 {
+		flex: 0 0 auto;
+		width: 100%;
+        margin-top: 20px;
+	}
+}
+
+@media (max-width: 768px) {
+    .col-md-6 {
+		width: 100%;
+    }
+}
+@media screen and (max-width: 480px) {
+	.section-title-block .section-title {
+		font-size: 36px;
+	}
+	.banner-content h1, .banner-content h1 a, .banner-content h2 {
+		font-size: 42px;
+	}	
+	#about ul.profile-info li .info-right {
+		width: 100%;
+		display: inline-block;
+		padding-left: 26px;
+	}
+	.share-icon {
+		line-height: 32px;
+	}
+	.share-icon .list-inline.list-social {
+		margin: 0;
+		display: block;
+		position: relative;
+	}
+}
+@media screen and (max-width: 420px) {
+	.section-title-block .section-title {
+		font-size: 32px;
+	}
+	.about-timeline-style .nav.nav-tabs > li button span.tab-title {
+		font-size: 16px;
+	}
+	.banner-content h1, .banner-content h1 a, .banner-content h2, #singlesectionbanner .banner-content h1, #singlesectionbanner .banner-content h2 {
+		font-size: 36px;
+	}
+	#firstDigit #mathfirstnum, #secondDigit #mathsecondnum {
+		width: 20px;
+	}
+	.modal-body {
+		padding: 0;
+	}
+}
+@media screen and (max-width: 375px) {
+	.section-title-block .section-title {
+		padding: 10px;
+	}
+	.intro-text h4 {
+		font-size: 20px;
+	}
+	
+	/*Timeline*/
+	.about-timeline-style .timeline li p.date, .about-timeline-style .timeline li p.date-inverted {
+		left: 12px;
+	}
+	.timeline li p.date, .timeline li p.date-inverted {
+		margin: 10px 0 20px 65px;
+		width: 168px;
+		font-size: 15px;
+	}
+	.timeline > li > .timeline-panel {
+		padding: 20px;
+	}
+	.about-timeline-style .nav.nav-tabs > li button span.tab-title {
+		display: block;
+	}
+	.about-timeline-style .nav.nav-tabs > li {
+		width: 100%;
+		margin: 0 auto 5px;
+	}
+	/*End Timeline*/
+	.contact-left {
+		float: none;
+	}
+	.contact-right {
+		margin: 15px 0 0;
+	}
+}
+@media screen and (max-width: 360px) {
+	.section-title-block .section-title {
+		font-size: 32px;
+		padding: 10px;
+	}
+}
+@media screen and (max-width: 320px) {
+	.section-title-block .section-title {
+		font-size: 28px;
+	}
+	.timeline li p.date, .timeline li p.date-inverted {
+		width: 155px;
+	}
+	.timeline li p.date, .timeline li p.date-inverted {
+		font-size: 14px;
+	}	
+}
